@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./logo.jpg" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style .css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+    <title>LuxeGlow - Luxury Beauty & Skincare</title>
+</head>
+<body class="bg-white text-gray-800 font-montserrat">
+    <!-- Dark Mode Toggle -->
+    <button id="dark-mode-toggle" class="fixed top-4 right-4 z-50 bg-gold text-white p-3 rounded-full shadow-lg hover:bg-pink-200 transition">
+        🌙
+    </button>
+
+    <!-- Chatbot Icon -->
+    <button id="chatbot-toggle" class="fixed bottom-4 right-4 z-50 bg-gold text-white p-4 rounded-full shadow-lg hover:bg-pink-200 transition transform hover:scale-110">
+        💬
+    </button>
+
+    <!-- Header -->
+    <header class="bg-beige shadow-md py-4">
+        <div class="container mx-auto flex justify-between items-center px-6">
+            <img src="./logo.jpg" alt="LuxeGlow logo" class="w-12 h-12 rounded-full">
+            <nav class="flex space-x-6">
+                <a href="#hero" class="text-gray-700 hover:text-gold transition">Home</a>
+                <a href="#about" class="text-gray-700 hover:text-gold transition">About</a>
+                <a href="#products" class="text-gray-700 hover:text-gold transition">Products</a>
+                <a href="#benefits" class="text-gray-700 hover:text-gold transition">Benefits</a>
+                <a href="#testimonials" class="text-gray-700 hover:text-gold transition">Testimonials</a>
+                <a href="#contact" class="text-gray-700 hover:text-gold transition">Contact</a>
+            </nav>
+            <button class="bg-gold text-white px-6 py-2 rounded-full hover:bg-pink-200 transition">Shop Now</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative bg-cover bg-center py-32" style="background-image: url('https://images.unsplash.com/photo-1515377905703-c4788e51af15?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080&q=80');">
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        <div class="relative container mx-auto text-center px-6 text-white">
+            <h1 class="text-6xl font-playfair font-bold mb-6">Nourish Your Natural Glow</h1>
+            <p class="text-2xl mb-10">Luxury organic skincare designed to empower your confidence and self-care journey.</p>
+            <div class="flex justify-center space-x-4">
+                <button class="bg-gold text-white px-8 py-4 rounded-2xl text-xl font-poppins font-bold hover:bg-pink-200 transition transform hover:scale-105 shadow-golden">Shop Now</button>
+                <button class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-2xl text-xl font-poppins font-bold hover:bg-white hover:text-gray-800 transition">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Story / About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1570554886111-e80fcca6a029?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80" alt="Luxury skincare products on marble counter with plants" class="rounded-2xl shadow-lg">
+                </div>
+                <div>
+                    <h2 class="text-4xl font-playfair font-bold text-gray-800 mb-6">Beauty That Begins Within</h2>
+                    <p class="text-lg text-gray-600 mb-8">Our founder, inspired by ancient rituals and modern science, crafted LuxeGlow to harmonize purity, sustainability, and confidence. Each product is a testament to our commitment to natural beauty that empowers your inner glow.</p>
+                    <div class="grid grid-cols-1 gap-6">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-gold rounded-full flex items-center justify-center mr-4">
+                                <span class="text-white font-bold">P</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-playfair font-semibold text-gray-800">Purity</h3>
+                                <p class="text-gray-600">100% organic, uncompromised ingredients for pure, radiant skin.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-gold rounded-full flex items-center justify-center mr-4">
+                                <span class="text-white font-bold">S</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-playfair font-semibold text-gray-800">Sustainability</h3>
+                                <p class="text-gray-600">Eco-friendly practices from farm to bottle, protecting our planet.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-gold rounded-full flex items-center justify-center mr-4">
+                                <span class="text-white font-bold">C</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-playfair font-semibold text-gray-800">Confidence</h3>
+                                <p class="text-gray-600">Empower your self-care journey with products that make you feel beautiful inside and out.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Highlights Section -->
+    <section id="products" class="py-20 bg-pink-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-playfair font-bold text-center text-gray-800 mb-12">Signature Products</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-golden transition transform hover:-translate-y-2">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300&q=80" alt="Organic Face Serum" class="w-full h-48 object-cover rounded-2xl mb-4">
+                    <h3 class="text-xl font-playfair font-semibold text-gray-800 mb-2">Organic Face Serum</h3>
+                    <p class="text-gray-600 mb-2">$89</p>
+                    <p class="text-gray-600 mb-4">Hydrating elixir with hyaluronic acid and botanical extracts.</p>
+                    <button class="bg-gold text-white px-6 py-3 rounded-2xl font-poppins font-bold hover:bg-pink-200 transition">Add to Cart</button>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-golden transition transform hover:-translate-y-2">
+                    <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300&q=80" alt="Glow Cream" class="w-full h-48 object-cover rounded-2xl mb-4">
+                    <h3 class="text-xl font-playfair font-semibold text-gray-800 mb-2">Glow Cream</h3>
+                    <p class="text-gray-600 mb-2">$75</p>
+                    <p class="text-gray-600 mb-4">Nourishing cream for radiant, youthful skin.</p>
+                    <button class="bg-gold text-white px-6 py-3 rounded-2xl font-poppins font-bold hover:bg-pink-200 transition">Add to Cart</button>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-golden transition transform hover:-translate-y-2">
+                    <img src="https://images.unsplash.com/photo-1570554886111-e80fcca6a029?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300&q=80" alt="Vitamin E Cleanser" class="w-full h-48 object-cover rounded-2xl mb-4">
+                    <h3 class="text-xl font-playfair font-semibold text-gray-800 mb-2">Vitamin E Cleanser</h3>
+                    <p class="text-gray-600 mb-2">$45</p>
+                    <p class="text-gray-600 mb-4">Gentle cleanser enriched with vitamin E for soft skin.</p>
+                    <button class="bg-gold text-white px-6 py-3 rounded-2xl font-poppins font-bold hover:bg-pink-200 transition">Add to Cart</button>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-golden transition transform hover:-translate-y-2">
+                    <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300&q=80" alt="Brightening Mask" class="w-full h-48 object-cover rounded-2xl mb-4">
+                    <h3 class="text-xl font-playfair font-semibold text-gray-800 mb-2">Brightening Mask</h3>
+                    <p class="text-gray-600 mb-2">$65</p>
+                    <p class="text-gray-600 mb-4">Vitamin C mask for even, glowing complexion.</p>
+                    <button class="bg-gold text-white px-6 py-3 rounded-2xl font-poppins font-bold hover:bg-pink-200 transition">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-playfair font-bold text-center text-gray-800 mb-12">Why Choose LuxeGlow?</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gold rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-white text-2xl">🌿</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">100% Natural</h3>
+                    <p class="text-gray-600">Organic ingredients free from harmful chemicals.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gold rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-white text-2xl">🐰</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Cruelty-Free</h3>
+                    <p class="text-gray-600">Never tested on animals, always ethical.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gold rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-white text-2xl">🩺</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Dermatologist-Tested</h3>
+                    <p class="text-gray-600">Clinically proven safe and effective.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gold rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-white text-2xl">♻️</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Eco-Packaging</h3>
+                    <p class="text-gray-600">Sustainable materials for a greener future.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-pink-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-playfair font-bold text-center text-gray-800 mb-12">LuxeGlow Love Stories</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-md text-center hover:shadow-golden transition transform hover:-translate-y-2">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100&q=80" alt="Sarah M. profile photo" class="w-16 h-16 rounded-full mx-auto mb-4 object-cover">
+                    <p class="text-gray-600 mb-6 italic">"LuxeGlow transformed my skin! It's glowing and feels so healthy. I feel confident and beautiful every day."</p>
+                    <div class="flex items-center justify-center mb-2">
+                        <span class="text-yellow-400 text-lg">★★★★★</span>
+                    </div>
+                    <p class="font-semibold text-gray-800">- Sarah M., Verified Customer</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-md text-center hover:shadow-golden transition transform hover:-translate-y-2">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100&q=80" alt="Emily R. profile photo" class="w-16 h-16 rounded-full mx-auto mb-4 object-cover">
+                    <p class="text-gray-600 mb-6 italic">"Finally, a brand that cares about nature and my skin equally. The organic ingredients make all the difference."</p>
+                    <div class="flex items-center justify-center mb-2">
+                        <span class="text-yellow-400 text-lg">★★★★★</span>
+                    </div>
+                    <p class="font-semibold text-gray-800">- Emily R., Beauty Enthusiast</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-md text-center hover:shadow-golden transition transform hover:-translate-y-2">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100&q=80" alt="Jessica L. profile photo" class="w-16 h-16 rounded-full mx-auto mb-4 object-cover">
+                    <p class="text-gray-600 mb-6 italic">"The results speak for themselves. My skin has never looked better. Highly recommend to everyone!"</p>
+                    <div class="flex items-center justify-center mb-2">
+                        <span class="text-yellow-400 text-lg">★★★★★</span>
+                    </div>
+                    <p class="font-semibold text-gray-800">- Jessica L., Skincare Lover</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before and After -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-playfair font-bold text-center text-gray-800 mb-12">Real Results</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="text-center">
+                    <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400&q=80" alt="Before skincare treatment" class="w-full h-64 object-cover rounded-2xl shadow-lg mb-4">
+                    <p class="text-gray-600">Before</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400&q=80" alt="After skincare treatment glowing skin" class="w-full h-64 object-cover rounded-2xl shadow-lg mb-4">
+                    <p class="text-gray-600">After</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-20 bg-gold text-white">
+        <div class="container mx-auto text-center px-6">
+            <h2 class="text-4xl font-playfair font-bold mb-4">Stay Radiant</h2>
+            <p class="text-xl mb-8">Subscribe for exclusive offers and beauty tips.</p>
+            <div class="max-w-md mx-auto flex">
+                <input type="email" placeholder="Your email" class="flex-1 px-4 py-2 rounded-l-full">
+                <button class="bg-white text-gold px-6 py-2 rounded-r-full hover:bg-gray-100 transition">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Shop</h3>
+                    <ul>
+                        <li><a href="#" class="hover:text-gold transition">All Products</a></li>
+                        <li><a href="#" class="hover:text-gold transition">Skincare</a></li>
+                        <li><a href="#" class="hover:text-gold transition">Makeup</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">About</h3>
+                    <ul>
+                        <li><a href="#" class="hover:text-gold transition">Our Story</a></li>
+                        <li><a href="#" class="hover:text-gold transition">Ingredients</a></li>
+                        <li><a href="#" class="hover:text-gold transition">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Contact</h3>
+                    <ul>
+                        <li><a href="#" class="hover:text-gold transition">Support</a></li>
+                        <li><a href="#" class="hover:text-gold transition">FAQ</a></li>
+                        <li><a href="#" class="hover:text-gold transition">Returns</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-gold transition">Instagram</a>
+                        <a href="#" class="hover:text-gold transition">Facebook</a>
+                        <a href="#" class="hover:text-gold transition">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-8">
+                <p>&copy; 2023 LuxeGlow. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>

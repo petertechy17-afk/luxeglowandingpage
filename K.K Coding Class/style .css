@@ -1,0 +1,148 @@
+/* Custom CSS for LuxeGlow Landing Page */
+
+:root {
+    --beige: #F5F5DC;
+    --blush-pink: #FFB6C1;
+    --white: #FFFFFF;
+    --gold: #FFD700;
+    --dark-bg: #1a1a1a;
+    --dark-text: #e0e0e0;
+    --dark-gold: #FFD700;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.font-playfair {
+    font-family: 'Playfair Display', serif;
+}
+
+.font-poppins {
+    font-family: 'Poppins', sans-serif;
+}
+
+.bg-beige {
+    background-color: var(--beige);
+}
+
+.bg-gold {
+    background-color: var(--gold);
+}
+
+.text-gold {
+    color: var(--gold);
+}
+
+.hover\:text-gold:hover {
+    color: var(--gold);
+}
+
+/* Dark mode styles */
+body.dark-mode {
+    background-color: var(--dark-bg);
+    color: var(--dark-text);
+}
+
+body.dark-mode .bg-beige {
+    background-color: #2a2a2a;
+}
+
+body.dark-mode .bg-white {
+    background-color: #2a2a2a;
+}
+
+body.dark-mode .bg-pink-50 {
+    background-color: #3a3a3a;
+}
+
+body.dark-mode .bg-gray-800 {
+    background-color: #1a1a1a;
+}
+
+body.dark-mode .text-gray-800 {
+    color: var(--dark-text);
+}
+
+body.dark-mode .text-gray-600 {
+    color: #b0b0b0;
+}
+
+body.dark-mode .text-gray-700 {
+    color: #c0c0c0;
+}
+
+body.dark-mode .bg-gold {
+    background-color: var(--dark-gold);
+}
+
+body.dark-mode .text-gold {
+    color: var(--dark-gold);
+}
+
+body.dark-mode .hover\:text-gold:hover {
+    color: var(--dark-gold);
+}
+
+/* Golden glow shadow */
+.shadow-golden {
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
+
+/* Hero overlay */
+#hero .absolute {
+    background: linear-gradient(135deg, rgba(0,0,0,0.6), rgba(255,215,0,0.2));
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .text-6xl {
+        font-size: 2.5rem;
+    }
+    .text-4xl {
+        font-size: 2rem;
+    }
+    .py-32 {
+        padding-top: 8rem;
+        padding-bottom: 8rem;
+    }
+}
+
+/* Subtle animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-up {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* Button hover effects */
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Product cards */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
